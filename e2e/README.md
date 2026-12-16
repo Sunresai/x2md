@@ -9,7 +9,7 @@ cargo test --locked --test e2e docx::
 ```
 
 The target also runs with `cargo test --locked` and the existing `just ci`.
-The ODT cases and their findings are listed in the [investigation report](REPORT.md).
+The ODT and PPTX cases are listed in the [investigation report](REPORT.md).
 
 ## Layout
 
