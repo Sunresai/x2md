@@ -9,7 +9,7 @@ cargo test --locked --test e2e docx::
 ```
 
 The target also runs with `cargo test --locked` and the existing `just ci`.
-The initial scaffold has helper checks only; format cases are added separately.
+The ODT cases and their findings are listed in the [investigation report](REPORT.md).
 
 ## Layout
 
