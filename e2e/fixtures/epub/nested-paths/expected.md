@@ -10,9 +10,9 @@ The chapter is stored in a nested directory.
 
 На полке стоят каталоги карт и фотографий. Сначала сотрудник проверяет обозначение папки, затем сверяет дату на обложке.
 
-- Карты района
-- Фотографии площади
-- Опись выдач
+*   Карты района
+*   Фотографии площади
+*   Опись выдач
 
 [Внешний указатель](https://example.org/catalogue)
 
@@ -23,6 +23,6 @@ The chapter is stored in a nested directory.
 A relative link remains relative in the extracted Markdown.
 
 | Документ | Состояние |
-| --- | --- |
+| - | - |
 | Карта | сверена |
 | Фото | возвращено |
